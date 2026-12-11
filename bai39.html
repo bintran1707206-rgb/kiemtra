@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 39 - Trang chủ Tổng hợp</title>
+    <style>
+        :root {
+            --primary: #0284c7;
+            --primary-dark: #0369a1;
+            --bg: #f1f5f9;
+            --card: #ffffff;
+            --text: #0f172a;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+        body { background: var(--bg); color: var(--text); line-height: 1.5; }
+        .container { max-width: 1020px; margin: 0 auto; padding: 0 16px; }
+        header { background: var(--card); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .nav-wrap { display: flex; justify-content: space-between; align-items: center; min-height: 64px; gap: 12px; flex-wrap: wrap; }
+        .brand { font-size: 1.25rem; font-weight: 800; color: var(--primary-dark); }
+        .btn-back { text-decoration: none; background: #f0f9ff; color: var(--primary-dark); border: 1px solid #bae6fd; padding: 8px 14px; border-radius: 8px; font-weight: 600; font-size: 0.9rem; }
+        main { padding: 24px 0 48px; }
+        .profile { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: #fff; border-radius: 12px; padding: 24px; text-align: center; margin-bottom: 22px; box-shadow: 0 6px 16px rgba(2,132,199,0.2); }
+        .profile p { margin-top: 6px; opacity: 0.95; }
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        .card { background: var(--card); border-radius: 12px; padding: 22px; box-shadow: 0 3px 10px rgba(0,0,0,0.05); }
+        .card h2 { font-size: 1.15rem; color: var(--primary-dark); margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+        ul { list-style: none; }
+        li { margin-bottom: 10px; }
+        a.item { display: flex; justify-content: space-between; align-items: center; padding: 11px 14px; border: 1px solid var(--border); border-radius: 8px; text-decoration: none; color: var(--text); font-weight: 600; transition: 0.2s; }
+        a.item:hover { border-color: var(--primary); background: #f0f9ff; color: var(--primary-dark); }
+        .note { font-size: 0.8rem; color: var(--muted); font-weight: 500; }
+        @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-wrap">
+            <div class="brand">Trang chủ Bài tập 39</div>
+            <a class="btn-back" href="index.html">← Về ClinicCare</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="profile">
+            <h1>Trần Vũ Tuấn Anh</h1>
+            <p>Mã số sinh viên: <strong>[Điền MSSV của bạn vào đây]</strong></p>
+            <p>Công nghệ Phần mềm — Khoa Công nghệ Thông tin</p>
+        </section>
+
+        <section class="grid">
+            <div class="card">
+                <h2>Bài tập T4 - T8</h2>
+                <ul>
+                    <li><a class="item" href="bai%20tap/TB/T4.html"><span>Bài tập T4</span><span>Mở →</span></a></li>
+                    <li><a class="item" href="bai%20tap/TB/T5.html"><span>Bài tập T5</span><span>Mở →</span></a></li>
+                    <li><a class="item" href="bai%20tap/TB/T6.html"><span>Bài tập T6</span><span>Mở →</span></a></li>
+                    <li><a class="item" href="bai%20tap/TB/T7.html"><span>Bài tập T7</span><span>Mở →</span></a></li>
+                    <li><a class="item" href="bai%20tap/TB/T8.html"><span>Bài tập T8</span><span>Mở →</span></a></li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Bài tập K4 - K8</h2>
+                <ul>
+                    <li><a class="item" href="bai%20tap/K/K4.HTML"><span>Bài tập K4</span><span>Mở →</span></a></li>
+                    <li><a class="item" href="bai%20tap/K/k5.html"><span>Bài tập K5</span><span>Mở →</span></a></li>
+                    <li><a class="item" href="bai%20tap/K/k6.html"><span>Bài tập K6</span><span>Mở →</span></a></li>
+                    <li><a class="item" href="bai%20tap/K/k7.html"><span>Bài tập K7</span><span>Mở →</span></a></li>
+                    <li><a class="item" href="bai%20tap/K/k8.html"><span>Bài tập K8 <span class="note">(nếu có file)</span></span><span>Mở →</span></a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
